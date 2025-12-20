@@ -147,4 +147,4 @@ pytest tests/
 
 ---
 
-📌 **Authors**: Arunbalaji
+📌 **Author**: Arunbalaji
