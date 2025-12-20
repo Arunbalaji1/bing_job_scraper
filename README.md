@@ -39,7 +39,7 @@ job_scraper_project/
 
 ### Installation
 # Clone or download the repository  
-git clone https://github.com/your-username/job_scraper_project.git  
+git clone https://github.com/Arunbalaji1/bing_job_scraper.git  
 cd job_scraper_project  
 
 ---
